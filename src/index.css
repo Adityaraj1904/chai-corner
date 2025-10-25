@@ -1,0 +1,38 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base font scaling for responsiveness */
+html {
+  font-size: 100%; /* 16px */
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background-color: #fffaf5; /* Sets a base bg color */
+  overflow-x: hidden; /* Prevents horizontal scrolling */
+}
+
+/* Makes images responsive by default */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  html {
+    font-size: 90%; /* 14.4px */
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  html {
+    font-size: 85%; /* 13.6px */
+  }
+}

@@ -1,0 +1,23 @@
+/* This is the sticky container for the navbar */
+.navbar-container {
+  position: sticky;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  padding: 6px 0; /* Padding for the top/bottom */
+  transition: background-color 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  
+}
+
+/* This is the style AT THE TOP (transparent) */
+.navbar-container.top {
+  background-color: transparent;
+  box-shadow: none; /* Explicitly no shadow */
+}
+
+/* This is the style WHEN SCROLLED (solid white) */
+.navbar-container.scrolled {
+  background-color: #ffffff;
+  box-shadow: 0 4px 20px rgba(49, 39, 41, 0.13);
+}
